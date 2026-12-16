@@ -1,0 +1,24 @@
+[
+  {
+    "id": "2026-12-16-0826-gl6l",
+    "at": "2026-12-16T00:26:00.000Z",
+    "date": "2026-12-16",
+    "meal": "just matcha",
+    "title": "Hot Matcha Latte",
+    "notes": "😋",
+    "photo": "photos/2026/12/2026-12-16-0826-gl6l.jpg",
+    "matcha": {
+      "style": "Hot latte",
+      "grade": "Ceremonial",
+      "brand": "Aya no Mori",
+      "grams": 4,
+      "waterMl": 100,
+      "tempC": 75,
+      "milk": "Dehusk",
+      "milkMl": 180,
+      "sweetener": "Maple Syrup",
+      "method": "Chasen",
+      "rating": 3
+    }
+  }
+]
