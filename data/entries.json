@@ -5,7 +5,7 @@
     "date": "2026-12-16",
     "meal": "just matcha",
     "title": "Hot Matcha Latte",
-    "notes": "",
+    "notes": "first of many matcha entries 😋",
     "photo": "photos/cups/2026/12/2026-12-16-0930-6k31-mxpgf3sf.jpg",
     "matcha": {
       "style": "Hot latte",
@@ -15,7 +15,7 @@
         "Plain"
       ],
       "powderId": "2026-12-16-0925-49ub",
-      "whiskId": null,
+      "whiskId": "2026-12-16-0935-xv0q",
       "grams": 4,
       "waterMl": 100,
       "tempC": 75,
@@ -23,7 +23,7 @@
       "milkMl": 80,
       "sweetener": "None",
       "method": "Frother",
-      "rating": null
+      "rating": 3
     }
   }
 ]
