@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "2026-12-16-0930-6k31",
+    "at": "2026-12-16T01:30:00.000Z",
+    "date": "2026-12-16",
+    "meal": "just matcha",
+    "title": "",
+    "notes": "",
+    "photo": "photos/cups/2026/12/2026-12-16-0930-6k31-mxpgf3sf.jpg",
+    "matcha": {
+      "style": "Iced latte",
+      "grade": "Ceremonial",
+      "brand": "Kanbayashi Shunsho - Aya no Mori Matcha",
+      "flavors": [],
+      "powderId": "2026-12-16-0925-49ub",
+      "whiskId": null,
+      "grams": null,
+      "waterMl": null,
+      "tempC": null,
+      "milk": "",
+      "milkMl": null,
+      "sweetener": "",
+      "method": "Chasen",
+      "rating": null
+    }
+  }
+]
