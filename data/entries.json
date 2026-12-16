@@ -1,26 +1,28 @@
 [
   {
     "id": "2026-12-16-0930-6k31",
-    "at": "2026-12-16T01:30:00.000Z",
+    "at": "2026-12-16T00:26:00.000Z",
     "date": "2026-12-16",
     "meal": "just matcha",
-    "title": "",
+    "title": "Hot Matcha Latte",
     "notes": "",
     "photo": "photos/cups/2026/12/2026-12-16-0930-6k31-mxpgf3sf.jpg",
     "matcha": {
-      "style": "Iced latte",
+      "style": "Hot latte",
       "grade": "Ceremonial",
       "brand": "Kanbayashi Shunsho - Aya no Mori Matcha",
-      "flavors": [],
+      "flavors": [
+        "Plain"
+      ],
       "powderId": "2026-12-16-0925-49ub",
       "whiskId": null,
-      "grams": null,
-      "waterMl": null,
-      "tempC": null,
-      "milk": "",
-      "milkMl": null,
-      "sweetener": "",
-      "method": "Chasen",
+      "grams": 4,
+      "waterMl": 100,
+      "tempC": 75,
+      "milk": "Dehusk",
+      "milkMl": 80,
+      "sweetener": "None",
+      "method": "Frother",
       "rating": null
     }
   }
