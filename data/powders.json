@@ -6,9 +6,12 @@
     "rating": 7,
     "size": 100,
     "opened": "2026-11-28",
+    "grade": null,
+    "leftG": null,
+    "leftAt": null,
     "photo": "photos/powders/2026/12/2026-12-17-0229-uffq-mxqgsjjp.jpg",
     "createdAt": "2026-12-16T18:29:13.240Z",
-    "updatedAt": "2026-12-16T18:29:13.334Z"
+    "updatedAt": "2026-12-16T20:12:08.349Z"
   },
   {
     "id": "2026-12-16-0925-49ub",
