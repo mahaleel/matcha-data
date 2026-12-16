@@ -65,6 +65,7 @@
     "title": "Hot Matcha Latte",
     "notes": "first of many matcha entries 😋",
     "photo": "photos/cups/2026/12/2026-12-16-0930-6k31-mxpgf3sf.jpg",
+    "madeFor": "me",
     "matcha": {
       "style": "Hot latte",
       "grade": "Ceremonial",
@@ -82,6 +83,7 @@
       "sweetener": "Maple Syrup",
       "method": "Frother",
       "rating": 3
-    }
+    },
+    "updatedAt": "2026-12-16T19:10:54.345Z"
   }
 ]
