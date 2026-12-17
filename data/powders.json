@@ -21,10 +21,10 @@
     "size": 30,
     "opened": "2026-12-15",
     "grade": "Ceremonial",
-    "leftG": null,
-    "leftAt": null,
+    "leftG": 3,
+    "leftAt": "2026-12-17T22:17:21.615Z",
     "photo": "photos/powders/2026/12/2026-12-16-0925-49ub-mxpgbwdy.jpg",
     "createdAt": "2026-12-16T01:25:40.228Z",
-    "updatedAt": "2026-12-16T20:10:00.462Z"
+    "updatedAt": "2026-12-17T22:17:21.615Z"
   }
 ]
