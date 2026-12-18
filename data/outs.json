@@ -1,0 +1,20 @@
+[
+  {
+    "id": "2026-12-18-1310-m0p4",
+    "at": "2026-12-18T05:10:00.000Z",
+    "date": "2026-12-18",
+    "drink": "Iced Matcha Latte",
+    "place": "Sobra Cafe Tomas Morato",
+    "price": 220,
+    "rating": null,
+    "strength": 3,
+    "sweetness": 3,
+    "again": "no",
+    "flavors": [
+      "Plain"
+    ],
+    "description": "just matcha",
+    "photo": "photos/outs/2026/12/2026-12-18-1310-m0p4-mxsm87lw.jpg",
+    "updatedAt": "2026-12-18T06:36:54.790Z"
+  }
+]
