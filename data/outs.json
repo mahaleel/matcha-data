@@ -8,13 +8,13 @@
     "price": 220,
     "rating": null,
     "strength": 3,
-    "sweetness": 3,
+    "sweetness": 2,
     "again": "no",
     "flavors": [
       "Plain"
     ],
     "description": "just matcha",
     "photo": "photos/outs/2026/12/2026-12-18-1310-m0p4-mxsm87lw.jpg",
-    "updatedAt": "2026-12-18T06:36:54.790Z"
+    "updatedAt": "2026-12-18T22:35:40.472Z"
   }
 ]
