@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-19-1233-cwn6",
+    "at": "2026-12-19T04:33:00.000Z",
+    "date": "2026-12-19",
+    "drink": "Classic Layered Matcha Latte",
+    "place": "Matchanese",
+    "price": null,
+    "rating": 8,
+    "strength": 4,
+    "sweetness": 3,
+    "again": "yes",
+    "flavors": [
+      "Plain"
+    ],
+    "description": "Made this myself! We used their Kagoshima house blend, the same matcha powder they use in their stores. What I loved most about this classic layered matcha latte was its distinct nutty flavor. So good!",
+    "photo": "photos/outs/2026/12/2026-12-19-1233-cwn6-mxwlx68e.jpg",
+    "updatedAt": "2026-12-21T01:39:24.498Z"
+  },
+  {
     "id": "2026-12-18-1310-m0p4",
     "at": "2026-12-18T05:10:00.000Z",
     "date": "2026-12-18",
