@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-22-1726-yuxu",
+    "at": "2026-12-22T09:26:00.000Z",
+    "date": "2026-12-22",
+    "drink": "Matcha Latte",
+    "place": "The Alley",
+    "price": 160,
+    "rating": 6,
+    "strength": 3,
+    "sweetness": 2,
+    "again": "no",
+    "flavors": [
+      "Plain"
+    ],
+    "description": "Ordered less sugar! Just a girl trying to stay mentally stable through matcha.",
+    "photo": "photos/outs/2026/12/2026-12-22-1726-yuxu-mxytyayt.jpg",
+    "updatedAt": "2026-12-22T14:59:46.566Z"
+  },
+  {
     "id": "2026-12-19-1238-mkjb",
     "at": "2026-12-19T04:38:00.000Z",
     "date": "2026-12-19",
