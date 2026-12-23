@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-23-2229-vuga",
+    "at": "2026-12-23T14:29:00.000Z",
+    "date": "2026-12-23",
+    "drink": "Cereal Oat Matcha",
+    "place": "Sipsters Cafe at SM Grand Central",
+    "price": 269,
+    "rating": 8,
+    "strength": 4,
+    "sweetness": 4,
+    "again": "yes",
+    "flavors": [
+      "Cereal"
+    ],
+    "description": "8g of matcha! It's creamy, with a strong matcha flavor and just the right sweetness from the cereal. The ice gets in the way, though. It's a bit hard to eat the cereal properly.",
+    "photo": "photos/outs/2026/12/2026-12-23-2229-vuga-my0gd83e.jpg",
+    "updatedAt": "2026-12-23T18:15:00.411Z"
+  },
+  {
     "id": "2026-12-23-1522-bb0b",
     "at": "2026-12-23T07:22:00.000Z",
     "date": "2026-12-23",
