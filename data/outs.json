@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-23-1522-bb0b",
+    "at": "2026-12-23T07:22:00.000Z",
+    "date": "2026-12-23",
+    "drink": "Mistletoe Matcha",
+    "place": "Better Half Cafe",
+    "price": 290,
+    "rating": 8,
+    "strength": 3,
+    "sweetness": 4,
+    "again": "yes",
+    "flavors": [
+      "Pistachio"
+    ],
+    "description": "Umami, nutty, with just the right amount of pistachio. Love that I can still taste the matchaaaa!",
+    "photo": "photos/outs/2026/12/2026-12-23-1522-bb0b-my0g6ws4.jpg",
+    "updatedAt": "2026-12-23T18:10:05.813Z"
+  },
+  {
     "id": "2026-12-22-1726-yuxu",
     "at": "2026-12-22T09:26:00.000Z",
     "date": "2026-12-22",
