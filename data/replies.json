@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-24-1612-7h62",
+    "parentKind": "cups",
+    "parentId": "2026-12-24-1609-mvtn",
+    "at": "2026-12-24T08:12:24.833Z",
+    "text": "🍵🍵🍵",
+    "photos": [
+      "photos/replies/2026/12/2026-12-24-1612-7h62-my1aa51r-0.jpg"
+    ],
+    "photo": null,
+    "updatedAt": "2026-12-24T08:12:24.976Z"
+  },
+  {
     "id": "2026-12-24-0215-kyub",
     "parentKind": "outs",
     "parentId": "2026-12-23-2229-vuga",
