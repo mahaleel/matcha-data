@@ -1,5 +1,19 @@
 [
   {
+    "id": "2026-12-25-2304-smb0",
+    "name": "Marukyu Koyamaen Aoarashi",
+    "description": "Grassy, refreshing, and slightly bitter with just the right amount of umami. I love how the matcha flavor still shines through the milk. Definitely one of my everyday favorites!",
+    "rating": 10,
+    "size": 40,
+    "opened": "2026-12-25",
+    "grade": "Ceremonial",
+    "leftG": 40,
+    "leftAt": "2026-12-25T15:04:39.479Z",
+    "photo": "photos/powders/2026/12/2026-12-25-2304-smb0-my34g504.jpg",
+    "createdAt": "2026-12-25T15:04:39.480Z",
+    "updatedAt": "2026-12-25T15:04:39.512Z"
+  },
+  {
     "id": "2026-12-17-0229-uffq",
     "name": "Kawami Uji Matcha Powder",
     "description": "earthy, slightly grassy, with a hint of bitterness and subtle umami. wasn't a fan at first, but i finally found a way to enjoy this one hehe.",
