@@ -30,6 +30,36 @@
     "updatedAt": "2026-12-25T15:09:58.410Z"
   },
   {
+    "id": "2026-12-25-2055-hv1z",
+    "at": "2026-12-25T12:55:00.000Z",
+    "date": "2026-12-25",
+    "meal": "just matcha",
+    "title": "Saved the last cup of Aoarashi for myself",
+    "notes": "Forever faveeee!",
+    "photo": "photos/cups/2026/12/2026-12-25-2055-hv1z-my34qhe5.jpg",
+    "madeFor": "me",
+    "qty": null,
+    "matcha": {
+      "style": "Iced latte",
+      "grade": null,
+      "brand": "Marukyu Koyamaen Aoarashi",
+      "flavors": [
+        "Plain"
+      ],
+      "powderId": "2026-12-25-2304-smb0",
+      "whiskId": "2026-12-16-0935-xv0q",
+      "grams": 5,
+      "waterMl": null,
+      "tempC": null,
+      "milk": "Oatside",
+      "milkMl": null,
+      "sweetener": "",
+      "method": "Chasen",
+      "rating": 5
+    },
+    "updatedAt": "2026-12-25T15:12:42.128Z"
+  },
+  {
     "id": "2026-12-24-1609-mvtn",
     "at": "2026-12-24T08:09:00.000Z",
     "date": "2026-12-24",
