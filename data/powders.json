@@ -47,12 +47,12 @@
     "description": "Love the umami! Tried it with a cold whisk, and it tasted really good even without sweetener. Worked perfectly with my usual matcha ratio, too.",
     "rating": 10,
     "size": 20,
-    "opened": "2026-12-26",
+    "opened": "2026-12-15",
     "grade": "Ceremonial",
-    "leftG": null,
-    "leftAt": null,
+    "leftG": 3,
+    "leftAt": "2026-12-26T18:54:36.559Z",
     "photo": "photos/powders/2026/12/2026-12-16-0925-49ub-mxpgbwdy.jpg",
     "createdAt": "2026-12-16T01:25:40.228Z",
-    "updatedAt": "2026-12-26T18:54:20.180Z"
+    "updatedAt": "2026-12-26T18:54:36.559Z"
   }
 ]
