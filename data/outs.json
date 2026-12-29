@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-28-1503-hfcr",
+    "at": "2026-12-28T07:03:00.000Z",
+    "date": "2026-12-28",
+    "drink": "Matcha Latte",
+    "place": "Hisbeans Kitchen at Tomas Morato",
+    "price": 230,
+    "rating": 5,
+    "strength": 2,
+    "sweetness": 2,
+    "again": "no",
+    "flavors": [
+      "Plain"
+    ],
+    "description": "where's the matcha",
+    "photo": "photos/outs/2026/12/2026-12-28-1503-hfcr-my8xrei8.jpg",
+    "updatedAt": "2026-12-29T16:44:04.786Z"
+  },
+  {
     "id": "2026-12-28-1328-jytw",
     "at": "2026-12-28T05:28:00.000Z",
     "date": "2026-12-28",
