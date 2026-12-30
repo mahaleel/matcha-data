@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-30-1753-vabh",
+    "at": "2026-12-30T09:53:00.000Z",
+    "date": "2026-12-30",
+    "meal": "just matcha",
+    "title": "Classic Matcha Late with Kogashi",
+    "notes": "Finally made a classic matcha latte!!! 🍵",
+    "photo": "photos/cups/2026/12/2026-12-30-1753-vabh-my9ywkt5.jpg",
+    "madeFor": "me",
+    "qty": null,
+    "matcha": {
+      "style": "Iced latte",
+      "grade": null,
+      "brand": "Matcha Super Kogashi",
+      "flavors": [
+        "Plain"
+      ],
+      "powderId": "2026-12-26-2209-a077",
+      "whiskId": "2026-12-16-0935-xv0q",
+      "grams": 4,
+      "waterMl": 40,
+      "tempC": 75,
+      "milk": "Oatside",
+      "milkMl": 100,
+      "sweetener": "1.8g Agave",
+      "method": "Chasen",
+      "rating": 4
+    },
+    "updatedAt": "2026-12-30T10:03:52.027Z"
+  },
+  {
     "id": "2026-12-26-2146-zykx",
     "at": "2026-12-26T13:46:00.000Z",
     "date": "2026-12-26",
