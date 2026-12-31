@@ -1,5 +1,35 @@
 [
   {
+    "id": "2027-01-01-0404-vvz4",
+    "at": "2026-12-31T20:04:00.000Z",
+    "date": "2027-01-01",
+    "meal": "just matcha",
+    "title": "Matcha before midnight ✨",
+    "notes": "ending the year on a matcha note!",
+    "photo": "photos/cups/2027/01/2027-01-01-0404-vvz4-mybzvtq7.jpg",
+    "madeFor": "me",
+    "qty": null,
+    "matcha": {
+      "style": "Iced latte",
+      "grade": null,
+      "brand": "Kanbayashi Shunsho - Aya no Mori Matcha",
+      "flavors": [
+        "Plain"
+      ],
+      "powderId": "2026-12-16-0925-49ub",
+      "whiskId": "2026-12-16-0935-xv0q",
+      "grams": 3,
+      "waterMl": null,
+      "tempC": null,
+      "milk": "Oatside",
+      "milkMl": null,
+      "sweetener": "",
+      "method": "Chasen",
+      "rating": null
+    },
+    "updatedAt": "2026-12-31T20:06:48.896Z"
+  },
+  {
     "id": "2026-12-30-1753-vabh",
     "at": "2026-12-30T09:53:00.000Z",
     "date": "2026-12-30",
