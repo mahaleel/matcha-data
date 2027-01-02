@@ -6,7 +6,7 @@
     "drink": "Matcha Oat Latte",
     "place": "Slowpoke Tomas Morato",
     "price": 230,
-    "rating": 5,
+    "rating": 6,
     "strength": 2,
     "sweetness": 3,
     "again": "no",
@@ -15,7 +15,7 @@
     ],
     "description": "Too milky for my liking. Wish the matcha came through more.",
     "photo": "photos/outs/2027/01/2027-01-02-1329-rqhl-mydzlemr.jpg",
-    "updatedAt": "2027-01-02T05:34:15.125Z"
+    "updatedAt": "2027-01-02T05:36:34.359Z"
   },
   {
     "id": "2027-01-01-2156-3lax",
